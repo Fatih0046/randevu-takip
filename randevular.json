@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "musteri": "Ayşe Yılmaz",
+    "tarih": "2026-11-23",
+    "saat": "10:00",
+    "hizmet": "Masaj",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 2,
+    "musteri": "Mehmet Demir",
+    "tarih": "2026-11-23",
+    "saat": "11:00",
+    "hizmet": "Sauna",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 3,
+    "musteri": "Zeynep Kaya",
+    "tarih": "2026-11-24",
+    "saat": "14:00",
+    "hizmet": "Yoga Dersi",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 4,
+    "musteri": "Ali Çelik",
+    "tarih": "2026-11-24",
+    "saat": "15:00",
+    "hizmet": "Pilates",
+    "tip": "vip",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 5,
+    "musteri": "Fatma Şahin",
+    "tarih": "2026-11-25",
+    "saat": "09:00",
+    "hizmet": "Cilt Bakımı",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 6,
+    "musteri": "Can Aydın",
+    "tarih": "2026-11-25",
+    "saat": "16:00",
+    "hizmet": "Diyetisyen Görüşmesi",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 7,
+    "musteri": "Elif Arslan",
+    "tarih": "2026-11-26",
+    "saat": "12:00",
+    "hizmet": "Hamam",
+    "tip": "vip",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 8,
+    "musteri": "Burak Koç",
+    "tarih": "2026-11-26",
+    "saat": "13:00",
+    "hizmet": "Masaj",
+    "tip": "standart",
+    "durum": "iptal"
+  },
+  {
+    "id": 9,
+    "musteri": "Selin Öztürk",
+    "tarih": "2026-11-27",
+    "saat": "10:00",
+    "hizmet": "Masaj",
+    "tip": "vip",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 10,
+    "musteri": "Emre Yıldız",
+    "tarih": "2026-11-27",
+    "saat": "17:00",
+    "hizmet": "Sauna",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 11,
+    "musteri": "Derya Polat",
+    "tarih": "2026-11-30",
+    "saat": "11:00",
+    "hizmet": "Yoga Dersi",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 12,
+    "musteri": "Murat Kurt",
+    "tarih": "2026-11-30",
+    "saat": "18:00",
+    "hizmet": "Pilates",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 13,
+    "musteri": "Gizem Aksoy",
+    "tarih": "2026-12-01",
+    "saat": "10:00",
+    "hizmet": "Cilt Bakımı",
+    "tip": "vip",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 14,
+    "musteri": "Hakan Özdemir",
+    "tarih": "2026-12-01",
+    "saat": "14:00",
+    "hizmet": "Hamam",
+    "tip": "standart",
+    "durum": "iptal"
+  },
+  {
+    "id": 15,
+    "musteri": "Büşra Çakır",
+    "tarih": "2026-12-02",
+    "saat": "15:00",
+    "hizmet": "Masaj",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 16,
+    "musteri": "Oğuz Erdoğan",
+    "tarih": "2026-12-02",
+    "saat": "16:00",
+    "hizmet": "Diyetisyen Görüşmesi",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 17,
+    "musteri": "Merve Tekin",
+    "tarih": "2026-12-03",
+    "saat": "09:00",
+    "hizmet": "Yoga Dersi",
+    "tip": "vip",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 18,
+    "musteri": "Kerem Bulut",
+    "tarih": "2026-12-04",
+    "saat": "12:00",
+    "hizmet": "Sauna",
+    "tip": "standart",
+    "durum": "tamamlandi"
+  },
+  {
+    "id": 19,
+    "musteri": "Ceren Güneş",
+    "tarih": "2026-12-07",
+    "saat": "13:00",
+    "hizmet": "Pilates",
+    "tip": "standart",
+    "durum": "aktif"
+  },
+  {
+    "id": 20,
+    "musteri": "Tolga Yavuz",
+    "tarih": "2026-12-08",
+    "saat": "10:00",
+    "hizmet": "Masaj",
+    "tip": "standart",
+    "durum": "aktif"
+  },
+  {
+    "id": 21,
+    "musteri": "Nur Karaca",
+    "tarih": "2026-12-09",
+    "saat": "11:00",
+    "hizmet": "Cilt Bakımı",
+    "tip": "vip",
+    "durum": "aktif"
+  },
+  {
+    "id": 22,
+    "musteri": "Sinan Acar",
+    "tarih": "2026-12-10",
+    "saat": "14:00",
+    "hizmet": "Hamam",
+    "tip": "standart",
+    "durum": "aktif"
+  },
+  {
+    "id": 23,
+    "musteri": "Pınar Doğan",
+    "tarih": "2026-12-11",
+    "saat": "17:00",
+    "hizmet": "Diyetisyen Görüşmesi",
+    "tip": "standart",
+    "durum": "aktif"
+  },
+  {
+    "id": 24,
+    "musteri": "Deniz Korkmaz",
+    "tarih": "2026-12-14",
+    "saat": "15:00",
+    "hizmet": "Sauna",
+    "tip": "standart",
+    "durum": "aktif"
+  }
+]
